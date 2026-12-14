@@ -24,3 +24,17 @@ TOP_K = 5
 # Cosine similarity below this = "not covered" -> the bot should refuse.
 # Tune it in Step 9 using your evaluation set.
 MIN_SIMILARITY = 0.35
+
+# --- Generation (Step 6) ---
+OLLAMA_URL = "http://localhost:11434/api/chat"
+# Start with the small model; switch to "llama3.1:8b" or "qwen2.5:7b" if your laptop
+# handles it (better instruction-following). Pull a model first: ollama pull llama3.2
+LLM_MODEL = "llama3.2"
+LLM_TEMPERATURE = 0.1        # low = consistent, less creative (what we want for health info)
+LLM_TIMEOUT_SECONDS = 180    # local models can be slow on the first call
+
+REFUSAL_TEXT = (
+    "I don't have enough information on that in my knowledge base (MedlinePlus). "
+    "Please check with a healthcare provider or visit medlineplus.gov."
+)
+DISCLAIMER = "This is general health information, not medical advice."
