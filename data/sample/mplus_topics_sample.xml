@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<health-topics total="3" date-generated="12/01/2026">
+  <health-topic meta-desc="Stroke warning signs" title="Stroke" url="https://medlineplus.gov/stroke.html" id="1" language="English" date-created="01/01/2001">
+    <also-called>Brain attack</also-called>
+    <full-summary>&lt;p&gt;A stroke is a medical emergency. Strokes happen when blood flow to your brain stops. Within minutes, brain cells begin to die.&lt;/p&gt;&lt;p&gt;Symptoms of stroke are:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sudden numbness or weakness of the face, arm or leg&lt;/li&gt;&lt;li&gt;Sudden confusion, trouble speaking or understanding speech&lt;/li&gt;&lt;li&gt;Sudden trouble seeing in one or both eyes&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;If you have any of these symptoms, you must get to a hospital quickly to begin treatment.&lt;/p&gt;</full-summary>
+    <group url="https://medlineplus.gov/brainandnerves.html" id="2">Brain and Nerves</group>
+  </health-topic>
+  <health-topic meta-desc="Asthma" title="Asthma" url="https://medlineplus.gov/asthma.html" id="2" language="English" date-created="01/01/2001">
+    <full-summary>&lt;p&gt;Asthma is a chronic disease that affects your airways. During an asthma attack, the lining of the airways swells and the muscles around them tighten.&lt;/p&gt;&lt;p&gt;Allergens such as pollen, dust mites and pet dander can trigger asthma symptoms like wheezing, coughing and chest tightness.&lt;/p&gt;</full-summary>
+    <group url="https://medlineplus.gov/lungsandbreathing.html" id="3">Lungs and Breathing</group>
+  </health-topic>
+  <health-topic meta-desc="Asma" title="Asma" url="https://medlineplus.gov/spanish/asthma.html" id="3" language="Spanish" date-created="01/01/2001">
+    <full-summary>&lt;p&gt;El asma es una enfermedad crónica.&lt;/p&gt;</full-summary>
+  </health-topic>
+</health-topics>

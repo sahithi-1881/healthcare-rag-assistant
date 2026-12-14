@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+data/raw/*.xml
+data/processed/
+data/chroma/
+eval/results/*.csv
+.DS_Store

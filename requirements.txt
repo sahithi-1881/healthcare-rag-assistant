@@ -1,0 +1,6 @@
+lxml>=5.0
+chromadb>=0.5
+sentence-transformers>=3.0
+pandas>=2.0
+python-dotenv>=1.0
+streamlit>=1.35
