@@ -25,7 +25,9 @@ def main():
     print(f"\n({r['disclaimer']})")
 
     if args.debug:
-        print(f"\n--- debug ---\ncovered={r['covered']}  refused={r['refused']}  "
+        print(f"\n--- debug ---\ncovered={r['covered']}  refused={r['refused']}  emergency={r['emergency']}  dose_guard={r['dose_guard']}  "
+              f"citation_retry={r['citation_retry']}  diagnosis_removed={r['diagnosis_removed']}  "
+              f"stray_refusal={r['stray_refusal']}  "
               f"top_similarity={r['top_similarity']}  model={r['model']}  latency={r['latency_seconds']}s")
         print("retrieved:", ", ".join(r["retrieved_chunk_ids"]))
 
