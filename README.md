@@ -1,4 +1,4 @@
-# Healthcare RAG Assistant
+# Askwell - Healthcare RAG Assistant
 
 A retrieval-augmented Q&A assistant over NLM MedlinePlus health topics, with an evaluation harness that measures retrieval accuracy, faithfulness, and refusal behavior.
 
