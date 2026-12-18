@@ -190,6 +190,12 @@ def answer(question: str, k: int = None):
         "diagnosis_removed": diagnosis_removed,
         "sources": sources,
         "retrieved_chunk_ids": [h.chunk_id for h in hits],
+        # Full retrieved passages, for the app's "show what the bot read" panel
+        "passages": [
+            {"ref": i, "title": h.topic_title, "url": h.source_url, "text": h.text,
+             "similarity": h.similarity, "rerank_score": h.rerank_score}
+            for i, h in enumerate(hits, 1)
+        ],
         "top_similarity": hits[0].similarity if hits else None,
         "model": LLM_MODEL,
         "latency_seconds": round(time.time() - start, 2),
